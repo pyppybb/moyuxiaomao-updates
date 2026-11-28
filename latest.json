@@ -1,5 +1,5 @@
 {
-  "version": "5.1.5",
-  "notes": "桌面小物体验版。",
-  "product": "moyuxiaomao-windows-x64"
+  "product": "moyuxiaomao-windows-x64",
+  "version": "5.1.6",
+  "notes": "新增新版自动提醒和「去下载」。已有桌面小物、猫条和 3D 换班都可以继续使用。"
 }
